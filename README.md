@@ -16,7 +16,7 @@ GitHub: https://github.com/MohammedSalman7
 
 # Data Model (Star Schema)
 
-![Star Schema](Screenshots/star_schema_model.png)
+![Star Schema](screenshots/star_schema_model.png)
 
 ---
 
@@ -24,7 +24,7 @@ GitHub: https://github.com/MohammedSalman7
 
 ## 1. Complete Dashboard Overview
 
-![Dashboard Overview](Screenshots/dashboard-overview.png)
+![Dashboard Overview](screenshots/dashboard-overview.png)
 
 ---
 
@@ -37,7 +37,7 @@ Key business metrics including:
 - Profit Margin %
 - Total Orders
 
-![KPI Summary](Screenshots/kpi-summary.png)
+![KPI Summary](screenshots/kpi-summary.png)
 
 ---
 
@@ -45,7 +45,7 @@ Key business metrics including:
 
 Displays sales performance across months and helps identify seasonal patterns and growth opportunities.
 
-![Monthly Sales Trend](Screenshots/monthly-sales-trend.png)
+![Monthly Sales Trend](screenshots/monthly-sales-trend.png)
 
 ---
 
@@ -53,7 +53,7 @@ Displays sales performance across months and helps identify seasonal patterns an
 
 Highlights the highest-performing products contributing to overall revenue.
 
-![Top Products](Screenshots/top-products.png)
+![Top Products](screenshots/top-products.png)
 
 ---
 
@@ -61,7 +61,7 @@ Highlights the highest-performing products contributing to overall revenue.
 
 Analyzes sales distribution across product categories and geographical regions.
 
-![Category Region Analysis](Screenshots/category-region-analysis.png)
+![Category Region Analysis](screenshots/category-region-analysis.png)
 
 ---
 
@@ -69,7 +69,7 @@ Analyzes sales distribution across product categories and geographical regions.
 
 Interactive filter allowing users to analyze performance for specific regions.
 
-![West Region Filter](Screenshots/west-region-filter.png)
+![West Region Filter](screenshots/west-region-filter.png)
 
 ---
 
